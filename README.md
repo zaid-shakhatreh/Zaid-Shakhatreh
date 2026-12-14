@@ -16,7 +16,7 @@
     <img src="https://img.shields.io/badge/PORTFOLIO-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <!-- (Portfolio) -->
-  <a href="https://www.linkedin.com/in/zaid-shakhatreh-177966324?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
+  <a href="[https://www.linkedin.com/in/zaid-shakhatreh-177966324?utm_source=share_via&utm_content=profile&utm_medium=member_android](https://zaid-shakhatreh.github.io/Portfolio-2/)" target="_blank">
     <img src="https://img.shields.io/badge/LINKEDIN-6d28d9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <!-- (Email) --> 
@@ -74,5 +74,5 @@
 | :--- | :--- | :--- | :--- |
 | **TRAFICON** | `C#` `.NET Framework` `ADO.NET` `SQL Server` `Guna UI2` | Comprehensive desktop application designed to automate traffic administration, driving license management, multi-stage exams, and renewals. | [🔗 Repository](https://github.com/zaid-shakhatreh/TRAFICON_Project.git) |
 | **Banking System Application** | `C++` `OOP` `Data Structures` `File Handling` | Robust console-based banking management system handling client accounts, secure transactions, user permissions, and audit logs. | [🔗 Repository](https://github.com/zaid-shakhatreh/BankSystemProject) |
-| **Personal Portfolio** | `HTML5` `CSS3` `JavaScript` | Modern, responsive personal portfolio showcasing my engineering background, featured software projects, and technical skills. | [🌐 Live Demo](https://zaid-shakhatreh.github.io/my-portfolio/) • [🔗 Repository](https://github.com/zaid-shakhatreh/my-portfolio) |
+| **Personal Portfolio** | `HTML5` `CSS3` `JavaScript` | Modern, responsive personal portfolio showcasing my engineering background, featured software projects, and technical skills. | [🌐 Live Demo]([https://zaid-shakhatreh.github.io/my-portfolio/](https://zaid-shakhatreh.github.io/Portfolio-2/)) • [🔗 Repository](https://github.com/zaid-shakhatreh/my-portfolio) |
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
